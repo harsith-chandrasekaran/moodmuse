@@ -1,0 +1,7 @@
+flask
+opencv-python
+deepface
+google-api-python-client
+numpy
+pandas
+tf-keras
